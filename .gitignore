@@ -1,0 +1,31 @@
+# Ruby / gem projects
+/.bundle
+/vendor/
+/*.gem
+/.yardoc
+/_yardoc
+/coverage/
+/pkg/
+/spec/reports/
+/tmp/
+/log/
+/InstalledFiles
+
+# Bundler, gemset, and environment
+.bundle
+Gemfile.lock
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Editors and IDEs
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# Other
+*.log
